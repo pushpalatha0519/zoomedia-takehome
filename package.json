@@ -1,0 +1,11 @@
+{
+  "name": "zoomedia-takehome",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CLI tool that turns unstructured text into a structured summary using an LLM API.",
+  "scripts": {
+    "start": "node src/index.js",
+    "example": "node src/index.js --mock examples/sample-input.txt"
+  }
+}
